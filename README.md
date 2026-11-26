@@ -13,7 +13,7 @@ recommendation drivers.
 
 **Tools & Technologies:** SAS Viya | SAS Model Studio | Excel
 
-[View Full Project Portfolio](INSERT_PORTFOLIO_LINK)
+[View Project](INSERT_PORTFOLIO_LINK)
 
 ---
 
