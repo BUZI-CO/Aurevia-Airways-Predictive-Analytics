@@ -72,7 +72,7 @@ The selected model achieved the following results:
 
 ## 5. Variable Importance
 
-Identified 10 influential factors associated with
+Identified 14 influential factors associated with
 customer recommendation decisions, providing insights
 into potential opportunities for improving the
 passenger experience.
