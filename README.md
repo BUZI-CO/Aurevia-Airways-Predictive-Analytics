@@ -49,6 +49,16 @@ a passenger would recommend the airline.
 
 <img width="959" height="504" alt="Screenshot 2026-11-21 152923" src="https://github.com/user-attachments/assets/2054fac6-2661-40d6-917e-d689b6cbbbda" />
 
+<img width="959" height="503" alt="Screenshot 2026-11-27 043347" src="https://github.com/user-attachments/assets/ed42b88e-c823-4bf4-868a-b68a78315e63" />
+
+<img width="959" height="506" alt="Screenshot 2026-11-27 043402" src="https://github.com/user-attachments/assets/5cd7bcd8-87eb-4102-b2ad-c637732b9e45" />
+
+<img width="957" height="500" alt="Screenshot 2026-11-27 043420" src="https://github.com/user-attachments/assets/0170ddae-a603-4a77-8280-cf7a2eb4981b" />
+
+<img width="959" height="505" alt="Screenshot 2026-11-27 043437" src="https://github.com/user-attachments/assets/129a98ae-a9f0-4ec9-a683-3a8dac0e9b79" />
+
+<img width="956" height="507" alt="Screenshot 2026-11-27 043452" src="https://github.com/user-attachments/assets/eb4569d1-9028-48e5-bf25-0bc22ac2c8be" />
+
 
 ---
 
