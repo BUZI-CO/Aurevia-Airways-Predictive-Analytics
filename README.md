@@ -23,9 +23,10 @@ Generated a synthetic dataset of 100,000 airline customer
 reviews containing passenger characteristics, service
 ratings, and customer recommendation outcomes.
 
-<!-- Insert downloadable dataset -->
+[aurevia_airways_reviews.zip](https://github.com/user-attachments/files/35478488/aurevia_airways_reviews.zip)
 
-<!-- Insert dataset screenshot -->
+<img width="959" height="548" alt="Screenshot 2026-11-27 035543" src="https://github.com/user-attachments/assets/99a9c924-b2ba-446c-af59-9d89b27fb59c" />
+
 
 ---
 
@@ -35,13 +36,14 @@ Examined the dataset and its variables to establish
 their suitability for predictive modeling, using
 customer recommendation as the target variable.
 
-<!-- Insert data exploration screenshot -->
+<img width="959" height="507" alt="Screenshot 2026-11-27 040423" src="https://github.com/user-attachments/assets/6d2fb4db-503d-4a0f-b0e9-ec4413032e7d" />
+
 
 ---
 
 ## 3. Predictive Model Development
 
-Developed four predictive modeling pipelines in SAS Viya
+Developed six predictive modeling pipelines in SAS Viya
 Model Studio using logistic regression to predict whether
 a passenger would recommend the airline.
 
