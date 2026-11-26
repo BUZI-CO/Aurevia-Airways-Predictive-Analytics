@@ -36,7 +36,7 @@ Examined the dataset and its variables to establish
 their suitability for predictive modeling, using
 customer recommendation as the target variable.
 
-<img width="959" height="507" alt="Screenshot 2026-11-27 040423" src="https://github.com/user-attachments/assets/6d2fb4db-503d-4a0f-b0e9-ec4413032e7d" />
+<img width="911" height="418" alt="Screenshot 2026-11-27 040552" src="https://github.com/user-attachments/assets/b9774d7b-a760-4911-a947-0017aadbe0e5" />
 
 
 ---
@@ -47,7 +47,8 @@ Developed six predictive modeling pipelines in SAS Viya
 Model Studio using logistic regression to predict whether
 a passenger would recommend the airline.
 
-<!-- Insert modeling pipeline screenshots -->
+<img width="959" height="504" alt="Screenshot 2026-11-21 152923" src="https://github.com/user-attachments/assets/2054fac6-2661-40d6-917e-d689b6cbbbda" />
+
 
 ---
 
@@ -60,11 +61,12 @@ The selected model achieved the following results:
 
 | Performance Metric | Result |
 |---|---:|
-| Classification Accuracy | 90% |
-| Misclassification Rate | 10% |
-| KS Statistic | 0.5683 |
+| Classification Accuracy | 94.75% |
+| Misclassification Rate | 5.25% |
+| KS Statistic | 0.8851 |
 
-<!-- Insert model comparison screenshot -->
+<img width="959" height="504" alt="Screenshot 2026-11-21 142846" src="https://github.com/user-attachments/assets/bf8afa83-93f4-4e53-83af-486197f6a169" />
+
 
 ---
 
@@ -75,7 +77,10 @@ customer recommendation decisions, providing insights
 into potential opportunities for improving the
 passenger experience.
 
-<!-- Insert variable importance screenshot -->
+<img width="725" height="296" alt="Screenshot 2026-11-21 212106" src="https://github.com/user-attachments/assets/12ab6683-9a96-4848-b24e-f86eb2d4725d" />
+
+[Parameter Estimates Aurevia.csv](https://github.com/user-attachments/files/35480819/Parameter.Estimates.Aurevia.csv)
+
 
 ---
 
@@ -85,9 +90,15 @@ Interpreted the selected model's results to translate
 predictive insights into potential business
 recommendations for airline management.
 
-<!-- Insert relevant model output screenshots -->
+<img width="844" height="305" alt="Screenshot 2026-11-27 042239" src="https://github.com/user-attachments/assets/3ff712ac-1d74-4b3d-b3bc-fdfb7b7016b2" />
 
-<!-- Insert SAS scoring code, if available -->
+<img width="844" height="307" alt="Screenshot 2026-11-27 042341" src="https://github.com/user-attachments/assets/759c3ab8-9da4-4b3f-a53c-09f626b5d6af" />
+
+<img width="846" height="307" alt="Screenshot 2026-11-27 042415" src="https://github.com/user-attachments/assets/4f499002-2410-4943-8abb-50080804b52c" />
+
+
+[score_code_Logistic Regression.zip](https://github.com/user-attachments/files/35481033/score_code_Logistic.Regression.zip)
+
 
 ---
 
