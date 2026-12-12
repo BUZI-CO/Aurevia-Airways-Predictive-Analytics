@@ -43,21 +43,25 @@ customer recommendation as the target variable.
 
 ## 3. Predictive Model Development
 
-Developed six predictive modeling pipelines in SAS Viya
-Model Studio using logistic regression to predict whether
+Developed eight predictive modeling pipelines in SAS Viya
+Model Studio using logistic regression, decision trees and gradient boosting to predict whether
 a passenger would recommend the airline.
 
-<img width="959" height="504" alt="Screenshot 2026-11-21 152923" src="https://github.com/user-attachments/assets/2054fac6-2661-40d6-917e-d689b6cbbbda" />
+<img width="957" height="507" alt="Screenshot 2026-12-12 185434" src="https://github.com/user-attachments/assets/0328c18a-5f40-4846-a3ce-e44d81577c47" />
 
-<img width="959" height="503" alt="Screenshot 2026-11-27 043347" src="https://github.com/user-attachments/assets/ed42b88e-c823-4bf4-868a-b68a78315e63" />
+<img width="959" height="506" alt="Screenshot 2026-12-12 185449" src="https://github.com/user-attachments/assets/dd270dba-5514-4852-a93c-a6c2bc995787" />
 
-<img width="959" height="506" alt="Screenshot 2026-11-27 043402" src="https://github.com/user-attachments/assets/5cd7bcd8-87eb-4102-b2ad-c637732b9e45" />
+<img width="958" height="504" alt="Screenshot 2026-12-12 185504" src="https://github.com/user-attachments/assets/ac53d861-55fe-489b-b631-5b957bcb9300" />
 
-<img width="957" height="500" alt="Screenshot 2026-11-27 043420" src="https://github.com/user-attachments/assets/0170ddae-a603-4a77-8280-cf7a2eb4981b" />
+<img width="959" height="506" alt="Screenshot 2026-12-12 185524" src="https://github.com/user-attachments/assets/02bfffad-93d7-44c5-97e8-c291c3126c2c" />
 
-<img width="959" height="505" alt="Screenshot 2026-11-27 043437" src="https://github.com/user-attachments/assets/129a98ae-a9f0-4ec9-a683-3a8dac0e9b79" />
+<img width="959" height="504" alt="Screenshot 2026-12-12 185549" src="https://github.com/user-attachments/assets/7155b998-4d29-4d21-b9a4-b96735c30027" />
 
-<img width="956" height="507" alt="Screenshot 2026-11-27 043452" src="https://github.com/user-attachments/assets/eb4569d1-9028-48e5-bf25-0bc22ac2c8be" />
+<img width="958" height="503" alt="Screenshot 2026-12-12 185616" src="https://github.com/user-attachments/assets/916728d1-2a37-4cd2-b38e-87f072ace62e" />
+
+<img width="959" height="505" alt="Screenshot 2026-12-12 185639" src="https://github.com/user-attachments/assets/517d4bbf-1685-4562-9e9e-fadc3d9935eb" />
+
+<img width="959" height="504" alt="Screenshot 2026-12-12 185658" src="https://github.com/user-attachments/assets/a7c1bdf7-7776-41df-ad3c-75e9aa2ef683" />
 
 
 ---
@@ -71,25 +75,31 @@ The selected model achieved the following results:
 
 | Performance Metric | Result |
 |---|---:|
-| Classification Accuracy | 94.75% |
-| Misclassification Rate | 5.25% |
-| KS Statistic | 0.8851 |
+| Classification Accuracy | 97.1% |
+| Misclassification Rate | 2.9% |
+| KS Statistic | 0.9315 |
 
-<img width="959" height="504" alt="Screenshot 2026-11-21 142846" src="https://github.com/user-attachments/assets/bf8afa83-93f4-4e53-83af-486197f6a169" />
+<img width="957" height="509" alt="Screenshot 2026-12-12 181621" src="https://github.com/user-attachments/assets/4457e688-c676-4c74-b6ad-f11bfa3f17fb" />
 
 
 ---
 
 ## 5. Variable Importance
 
-Identified 14 influential factors associated with
+Identified the top 5 influential factors associated with
 customer recommendation decisions, providing insights
 into potential opportunities for improving the
 passenger experience.
 
-<img width="725" height="296" alt="Screenshot 2026-11-21 212106" src="https://github.com/user-attachments/assets/12ab6683-9a96-4848-b24e-f86eb2d4725d" />
+<img width="910" height="455" alt="Screenshot 2026-12-12 153556" src="https://github.com/user-attachments/assets/adf70eb1-922a-424d-b296-257b75f28e70" />
 
-[Parameter Estimates Aurevia.csv](https://github.com/user-attachments/files/35480819/Parameter.Estimates.Aurevia.csv)
+<img width="910" height="457" alt="Screenshot 2026-12-12 153629" src="https://github.com/user-attachments/assets/739f5b54-44a1-4a84-ac01-e2ac052c1855" />
+
+<img width="910" height="458" alt="Screenshot 2026-12-12 153702" src="https://github.com/user-attachments/assets/a4c14a2c-8010-47ac-bde5-47ac72f1c827" />
+
+<img width="908" height="455" alt="Screenshot 2026-12-12 153726" src="https://github.com/user-attachments/assets/33b41b25-481b-4fc6-a49b-a595476c308a" />
+
+<img width="910" height="457" alt="Screenshot 2026-12-12 153751" src="https://github.com/user-attachments/assets/7c7d1719-cd82-4238-80eb-da4b52f12512" />
 
 
 ---
@@ -100,14 +110,19 @@ Interpreted the selected model's results to translate
 predictive insights into potential business
 recommendations for airline management.
 
-<img width="844" height="305" alt="Screenshot 2026-11-27 042239" src="https://github.com/user-attachments/assets/3ff712ac-1d74-4b3d-b3bc-fdfb7b7016b2" />
+<img width="846" height="306" alt="Screenshot 2026-12-12 185904" src="https://github.com/user-attachments/assets/80c5f2ca-a6b1-4d11-86c8-8ba7d8901445" />
 
-<img width="844" height="307" alt="Screenshot 2026-11-27 042341" src="https://github.com/user-attachments/assets/759c3ab8-9da4-4b3f-a53c-09f626b5d6af" />
+<img width="848" height="306" alt="Screenshot 2026-12-12 185925" src="https://github.com/user-attachments/assets/66f71ac4-1368-477f-8378-47946eb6c329" />
 
-<img width="846" height="307" alt="Screenshot 2026-11-27 042415" src="https://github.com/user-attachments/assets/4f499002-2410-4943-8abb-50080804b52c" />
+<img width="847" height="307" alt="Screenshot 2026-12-12 185946" src="https://github.com/user-attachments/assets/e8a7228d-4002-4e30-8953-b62431039afd" />
+
+<img width="846" height="306" alt="Screenshot 2026-12-12 190015" src="https://github.com/user-attachments/assets/615740ed-c6b7-4c47-9b90-747ada290fa8" />
+
+<img width="846" height="307" alt="Screenshot 2026-12-12 190033" src="https://github.com/user-attachments/assets/70238a52-5f53-4ae5-a9ec-5b3dab40551d" />
 
 
-[score_code_Logistic Regression.zip](https://github.com/user-attachments/files/35481033/score_code_Logistic.Regression.zip)
+[score_code_Gradient Boosting (2).zip](https://github.com/user-attachments/files/36257564/score_code_Gradient.Boosting.2.zip)
+
 
 
 ---
